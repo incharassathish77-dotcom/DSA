@@ -38,6 +38,7 @@ Feel free to explore the directories and use this README as a quick index for pr
 | ------- |
 | [0007-reverse-integer](https://github.com/incharassathish77-dotcom/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/incharassathish77-dotcom/DSA/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/incharassathish77-dotcom/DSA/tree/master/0013-roman-to-integer) |
 ## Array
 |  |
 | ------- |
@@ -47,9 +48,11 @@ Feel free to explore the directories and use this README as a quick index for pr
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/incharassathish77-dotcom/DSA/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/incharassathish77-dotcom/DSA/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/incharassathish77-dotcom/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/incharassathish77-dotcom/DSA/tree/master/0020-valid-parentheses) |
 ## Stack
 |  |
